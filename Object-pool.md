@@ -12,4 +12,4 @@ Simple usage
  prefab.InstantiateFromPool(transform.position, transform.rotation);
 ```
 
-When destroyed call **.Release**
+When needed call **.Release**

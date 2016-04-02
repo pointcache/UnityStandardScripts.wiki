@@ -4,8 +4,8 @@ ObjectPool has 2 pool lists
 Custom - you put there your prefab and specify max number of copies and a keyword - a shortcut you can use in code to quickly create something.
 
 Simple usage
-1. Get a reference to the prefab you want to instantiate
-2. call .InstantiateFromPool on it, providing position and rotation
+ 1. Get a reference to the prefab you want to instantiate
+ 2. call .InstantiateFromPool on it, providing position and rotation
 
 ```csharp
  GameObject prefab = (GameObject) Resources.Load("SomePrefab");

@@ -1,2 +1,2 @@
-[Object pool]
+[[Object pool]]
 [Constraints]

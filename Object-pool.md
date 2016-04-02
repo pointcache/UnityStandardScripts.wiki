@@ -5,9 +5,11 @@ Custom - you put there your prefab and specify max number of copies and a keywor
 
 Simple usage
  1. Get a reference to the prefab you want to instantiate
- 2. call .InstantiateFromPool on it, providing position and rotation
+ 2. call **.InstantiateFromPool** on it, providing position and rotation
 
 ```csharp
  GameObject prefab = (GameObject) Resources.Load("SomePrefab");
  prefab.InstantiateFromPool(transform.position, transform.rotation);
 ```
+
+When destroyed call **.Release**

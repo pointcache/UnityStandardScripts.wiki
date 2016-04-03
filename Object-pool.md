@@ -3,6 +3,9 @@ The system creates a new pool for every new object.
 ObjectPool has 2 pool lists
 Custom - you put there your prefab and specify max number of copies and a keyword - a shortcut you can use in code to quickly create something.
 
+Both methods below create object pool manager without the need to drop it in scene or setup anything.
+If you need to pre configure your pools you drop it in scene (make empty GO, attach the pool class to it).
+
 Simple usage
  1. Get a reference to the prefab you want to instantiate
  2. call **.InstantiateFromPool** on it, providing position and rotation
@@ -25,3 +28,4 @@ GameObject prefab = (GameObject) Resources.Load("SomePrefab");
 
 pooledGO.Release();
 ```
+![](http://i.imgur.com/fNm9Qr1.png)

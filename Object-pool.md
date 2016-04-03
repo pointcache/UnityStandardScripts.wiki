@@ -13,3 +13,15 @@ Simple usage
 ```
 
 When needed call **.Release**
+
+
+Another example
+
+```csharp
+GameObject prefab = (GameObject) Resources.Load("SomePrefab");
+ GameObject pooledGO = prefab.InstantiateFromPool(transform.position, transform.rotation);
+
+... do something
+
+pooledGO.Release();
+```

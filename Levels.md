@@ -1,10 +1,10 @@
-USTD provides simple starting point for a Level Management system.
+USS provides simple starting point for a Level Management system.
 
-USTDLevels use:
- * [[USTDEditorPrefs]]
+USSLevels use:
+ * [[USSEditorPrefs]]
  * [[ScriptableObjectFactory]]
 
-In USTD [[Level]] is a collection of scenes unified by loading mechanism.
+In USS [[Level]] is a collection of scenes unified by loading mechanism.
 
 It automatically handles things like path, build settings, in editor opening of all level scenes and so on.
 This allows fluid workflow in scenarios like -

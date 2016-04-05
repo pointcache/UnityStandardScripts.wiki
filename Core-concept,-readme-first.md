@@ -13,7 +13,7 @@ gameobject it is sitting on. Then it will subscribe itself to Updater's stdUpdat
 
 The USTDBase derived objects dont implement Unity Update(), they use **override stdUpdate()** .
 
-**So no matter how much components are attached to one GO, while they are derived from USTDBase they are collectively receiving JUST ONE update call per whole stack, effectively allowing you to have big amount of small focused components with low performance overhead.**
+**So no matter how much components are attached to one GO, while they are derived from USSBase they are collectively receiving JUST ONE update call per whole stack, effectively allowing you to have big amount of small focused components with low performance overhead.**
 
 Please look at implementation of [[PositionConstraint]] for example.
 

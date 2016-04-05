@@ -1,4 +1,9 @@
 USTD provides simple starting point for a Level Management system.
+
+USTDLevels use:
+ * [[USTDEditorPrefs]]
+ * [[ScriptableObjectFactory]]
+
 In USTD [[Level]] is a collection of scenes unified by loading mechanism.
 
 It automatically handles things like path, build settings, in editor opening of all level scenes and so on.
@@ -11,3 +16,11 @@ This also provides a convenient way for multiple people to work on the same loca
 
 Please see the video for example:
 [VIDEO](https://youtu.be/z63qi5_X0J4)
+
+Classes :
+* [[Level]] - container for scenes with additional functionality
+* [[Level Activator]] - one time use object that performs the level load
+* [[Levels Database]] - holds levels info, is automatically rebuilt on Editor Application state change(convenience/optional)
+
+Editor Classes:
+* [[LevelsTools]] - collection of editor related code that streamlines work with levels, adding automation and editor functionality.

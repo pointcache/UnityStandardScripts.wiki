@@ -1,6 +1,6 @@
 # uSS Base class and Updater
 
-uSS uses another base class on top of MonoBehaviour - USTDBase
+uSS uses another base class on top of MonoBehaviour - USSBase
 This class allows uSS to use USSUpdater component.
 
 The USSUpdater(or Updater) **cuts the amount of Unity messaging void Update() calls** to 1 per set of USTD components.

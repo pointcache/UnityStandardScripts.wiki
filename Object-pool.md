@@ -29,3 +29,8 @@ GameObject prefab = (GameObject) Resources.Load("SomePrefab");
 pooledGO.Release();
 ```
 ![](http://i.imgur.com/fNm9Qr1.png)
+
+# Recommendations 
+
+It is recommended to use OnEnable and OnDisable
+for "resetting" the object state. Once object gets in pool, he is disabled, once gets out Enabled back, so if you don't reset state the object will continue from the point you released it.

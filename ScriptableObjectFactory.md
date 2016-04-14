@@ -1,0 +1,1 @@
+Pretty standard editor extension that is a must have.
